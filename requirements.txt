@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+openai
+streamlit-option-menu
+PyPDF2
